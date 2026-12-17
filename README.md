@@ -1,20 +1,18 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/0c598cb6-4c84-4eb9-9ccc-87c5ddf19c7d" alt="Header" width="100%" />
-  
+
   <br><br>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=79A8FF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Ant%C3%B4nio+Augusto!;Engenheiro+de+Software;Focado+em+Back-end%2C+Dados+e+IA&v=3" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=79A8FF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Ant%C3%B4nio+Augusto!;Engenheiro+de+Software;Focado+em+Back-end%2C+Dados+e+IA&v=3" alt="Ant&ocirc;nio Augusto, Engenheiro de Software focado em Back-end, Dados e IA" />
 </div>
 
 <br>
 
 ### 👨‍💻 Sobre Mim
 
-Estudante do 9º período de Engenharia de Software no Instituto Nacional de Telecomunicações (INATEL). Sou focado no desenvolvimento de aplicações de ponta a ponta, unindo a infraestrutura de back-end, engenharia de dados e soluções de inteligência artificial para criar sistemas funcionais e escaláveis.
+Engenheiro de Software formado pelo Inatel, focado no desenvolvimento de aplicações de ponta a ponta unindo back-end, engenharia de dados e soluções de inteligência artificial para criar sistemas funcionais e escaláveis.
 
-- 🚀 **Foco de Atuação:** Back-end, Engenharia de Dados, Inteligência Artificial, IoT e Front-End.
-- 🛠️ **Vivência Prática:** Desenvolvimento de APIs REST, processamento analítico de dados, telas interativas e agentes inteligentes.
-- 💼 **Trajetória:** Experiência construída como estagiário de P&D na Huawei e pesquisador bolsista em laboratórios de IoT e Automação no Inatel.
+---
 
 ### 📜 Minha História
 
@@ -26,25 +24,17 @@ Sou apaixonado por tecnologia e estou constantemente explorando novas ferramenta
 
 <div align="center">
 
-### 📊 Data Engineering & Big Data
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mongodb,mysql,supabase,postgresql" alt="Data Techs" />
-</p>
+### 📊 Dados e Back-end
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,postgres,mysql,mongodb,supabase" alt="Python, FastAPI, Flask, Node.js, PostgreSQL, MySQL, MongoDB, Supabase" />
 
-### 💻 Fullstack & Core Dev
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,fastapi,react,nextjs,html,css,tailwind" alt="Fullstack Techs" />
-</p>
+### 💻 Front-end
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind" alt="JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS" />
 
-### ⚡ IoT & Hardware Design
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino,c,cpp" alt="IoT Techs" />
-</p>
+### ⚡ IoT e Embarcados
+<img src="https://skillicons.dev/icons?i=c,cpp,arduino" alt="C, C++, Arduino" />
 
-### 🔧 Tools & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,jenkins,git,github,postman,vercel" alt="DevOps Tools" />
-</p>
+### 🔧 Ferramentas e DevOps
+<img src="https://skillicons.dev/icons?i=git,github,docker,jenkins,postman,vercel" alt="Git, GitHub, Docker, Jenkins, Postman, Vercel" />
 
 </div>
 
@@ -52,70 +42,42 @@ Sou apaixonado por tecnologia e estou constantemente explorando novas ferramenta
 
 ### 📂 Projetos de Destaque
 
-* 🧪 **[EssentIA](https://github.com/AntonioAugustoo)** (2025): Aplicação de Inteligência Artificial para recomendação personalizada de fragrâncias em tempo real. Atuei no desenvolvimento do Front-end responsivo (HTML5/CSS3/JS), criando um quiz dinâmico e um guarda-roupa virtual integrados a um agente IA estruturado com LangGraph, sistema RAG e GPT-4o-mini.
-* 🎬 **[Pipoqueiro](https://github.com/AntonioAugustoo)** (2025): Plataforma completa full-stack de reviews e descoberta de filmes. Responsável pelo Front-end e Design System construídos com React 19, Vite e TailwindCSS. O sistema conta com catálogo de 500k+ filmes (TMDb API), chatbot OpenAI para sugestões, autenticação JWT e automação de deploys com Jenkins e Docker.
-* 🩺 **[EMG-Facial](https://github.com/AntonioAugustoo)** (2025): Projeto inovador que mede a contração do músculo zigomático do rosto através de sinais EMG (eletromiografia), funcionando essencialmente como um "sorrisômetro". O sistema captura, processa e analisa os sinais elétricos musculares em tempo real, fornecendo dados precisos sobre a intensidade e qualidade dos sorrisos através de gráficos interativos e análise estatística.
+* 🩺 **ALERTA** (2026) · 🏆 *Premiado na 45ª FETIN*
+  Monitoramento de risco de queda hospitalar com wearable. Painel em tempo real com alerta crítico, telemetria e histórico de quedas.
+  `Next.js` `TypeScript` `Tailwind CSS` `Flask` `ESP32-C3`
 
----
+* 🪰 **FlyCheck** (2026) · *Trabalho de Conclusão de Curso*
+  Extensão para VS Code que analisa código gerado por IA, aponta padrões inseguros e explica os erros a quem está aprendendo.
+  `TypeScript` `VS Code API` `AST` `LLM`
 
-<div align="center">
-<table border="0">
-<tr>
-<td width="50%" valign="center" align="center">
+* 🧪 **EssentIA** (2025)
+  Recomendação personalizada de fragrâncias com agente de IA. Atuei no front-end: quiz dinâmico e guarda-roupa virtual.
+  `JavaScript` `LangGraph` `RAG` `GPT-4o-mini`
 
-### 📈 Linguagens Mais Usadas
-<img src="https://github-readme-stats-gules-two-56.vercel.app/api/top-langs/?username=AntonioAugustoo&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&bg_color=0D1117&title_color=79A8FF&text_color=FFFFFF" alt="Top Languages" />
-
-</td>
-<td width="50%" valign="center" align="center">
-
-### 💻 Coding Style
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="90%"/>
-
-</td>
-</tr>
-</table>
-</div>
-
----
-
-<h3 align="center">📊 Estatísticas do GitHub</h3>
-
-<div align="center">
-  <img src="https://github-readme-stats-gules-two-56.vercel.app/api?username=AntonioAugustoo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AntonioAugustoo&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
-
----
-
-<h3 align="center">📫 Como me encontrar</h3>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/antonioaugustodassumpcao/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:antonioaugusto7122@hotmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-</div>
+* 🎬 **Pipoqueiro** (2025)
+  Plataforma de reviews e descoberta de filmes com chatbot de sugestões. Fui responsável pelo front-end e pelo design system.
+  `React 19` `Vite` `Tailwind CSS` `JWT` `Docker` `Jenkins`
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer&text=Obrigado%20pela%20visita!&fontSize=30&fontColor=fff&animation=twinkling" width="100%"/>
+### 📊 Estatísticas do GitHub
 
-### 💭 "A inteligência artificial é a eletricidade do futuro, e os dados são o combustível que a mantém acesa."
+<img src="https://github-readme-stats-gules-two-56.vercel.app/api?username=AntonioAugustoo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estatísticas do GitHub" />
+<img src="https://github-readme-stats-gules-two-56.vercel.app/api/top-langs/?username=AntonioAugustoo&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&bg_color=0D1117&title_color=79A8FF&text_color=FFFFFF" alt="Linguagens mais usadas" />
 
-<br>
+### 📫 Como me encontrar
 
-<img src="https://komarev.com/ghpvc/?username=AntonioAugustoo&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/AntonioAugustoo?label=FOLLOWERS&style=for-the-badge&color=blue&logo=github" alt="GitHub followers"/>
-<img src="https://img.shields.io/github/stars/AntonioAugustoo?label=STARS&style=for-the-badge&color=yellow&logo=github" alt="GitHub stars"/>
+<a href="https://www.linkedin.com/in/antonioaugustodassumpcao/" target="_blank">
+  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="mailto:antonioaugusto7122@hotmail.com">
+  <img src="https://img.shields.io/badge/-E--mail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
+</a>
 
 <br><br>
 
-<sub>⚡ Desenvolvido com inovação, café e código limpo</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" width="100%" alt="" />
 
 </div>
